@@ -1,0 +1,11 @@
+name = "e2ee-chat-worker"
+main = "worker/index.ts"
+compatibility_date = "2024-01-01"
+
+[[kv_namespaces]]
+binding = "CHAT_ROOMS"
+id = "kv_namespace_placeholder"
+preview_id = "kv_preview_namespace_placeholder"
+
+[vars]
+TURN_URL = "turn:global.turn.twilio.com:3478?transport=udp"
